@@ -1,0 +1,33 @@
+{
+  "_instrucciones": [
+    "Este archivo controla lo que se ve en https://911gpscolombia.com/status",
+    "No borres la clave _instrucciones, la página la ignora al leer los datos.",
+    "",
+    "services: usa solo uno de estos valores para cada clave: operational, degraded, down, maintenance",
+    "  operational  = funcionando con normalidad",
+    "  degraded     = funcionando pero con fallas o lentitud",
+    "  down         = caído",
+    "  maintenance  = en mantenimiento programado",
+    "",
+    "last_updated: escribe la fecha y hora en que editaste este archivo, en texto libre, ej: 2 de diciembre de 2026, 9:00 a.m.",
+    "",
+    "incidents: lista de incidentes recientes, el más nuevo de primero. Para agregar uno, copia este bloque dentro de los corchetes [ ] de 'incidents', separado por una coma del que ya esté:",
+    "  { \"date\": \"2 dic 2026, 9:00 a.m.\", \"title\": \"Título corto del incidente\", \"desc\": \"Descripción de una o dos frases.\" }",
+    "Las comillas van SIN barra invertida delante, así: \"date\" y no \\\"date\\\". Si copias el ejemplo de arriba tal cual, ya están bien.",
+    "",
+    "Si no hay incidentes que mostrar, deja incidents como una lista vacía: []"
+  ],
+  "last_updated": "2 de diciembre de 2026, 9:00 a.m.",
+  "services": {
+    "plataforma": "operational",
+    "gps": "operational",
+    "mapas": "operational",
+    "push_android": "operational",
+    "push_ios": "operational",
+    "sms": "operational",
+    "email": "operational",
+    "comandos": "operational",
+    "central": "operational"
+  },
+  "incidents": []
+}
