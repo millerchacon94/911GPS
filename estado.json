@@ -34,6 +34,8 @@
     "comandos": "operational",
     "central": "operational"
   },
-  "incidents": [{ \"date\": \"2 dic 2026, 9:00 a.m.\", \"title\": \"Actualización del sistema .12\", \"desc\": \"Corrección de parametros y render.\" }",
-    ]
+"incidents": [
+    { "date": "2 dic 2026, 9:00 a.m.", "title": "Actualización del sistema v.12", "desc": "Corrección de parámetros y render." },
+    { "date": "14 nov 2026, 4:00 p.m.", "title": "Reestablecimiento mensajería SMS", "desc": "Mensajería de texto corregida." }
+]
 }
