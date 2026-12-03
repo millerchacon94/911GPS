@@ -29,5 +29,5 @@
     "comandos": "operational",
     "central": "operational"
   },
-  "incidents": []
+  "incidents": " { \"date\": \"2 dic 2026, 9:00 a.m.\", \"title\": \"Título corto del incidente\", \"desc\": \"Descripción de una o dos frases.\" }"
 }
