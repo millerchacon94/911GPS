@@ -11,11 +11,16 @@
     "",
     "last_updated: escribe la fecha y hora en que editaste este archivo, en texto libre, ej: 2 de diciembre de 2026, 9:00 a.m.",
     "",
-    "incidents: lista de incidentes recientes, el más nuevo de primero. Para agregar uno, copia este bloque dentro de los corchetes [ ] de 'incidents', separado por una coma del que ya esté:",
-    "  { \"date\": \"2 dic 2026, 9:00 a.m.\", \"title\": \"Título corto del incidente\", \"desc\": \"Descripción de una o dos frases.\" }",
-    "Las comillas van SIN barra invertida delante, así: \"date\" y no \\\"date\\\". Si copias el ejemplo de arriba tal cual, ya están bien.",
+    "incidents: lista de incidentes recientes, el más nuevo de primero. IMPORTANTE: 'incidents' siempre debe ser una lista entre corchetes [ ], nunca un bloque suelto. Si no hay incidentes, déjalo exactamente así:",
+    "  \"incidents\": []",
     "",
-    "Si no hay incidentes que mostrar, deja incidents como una lista vacía: []"
+    "Para agregar un incidente, pon el bloque DENTRO de los corchetes, así (fíjate que sigue habiendo [ ] rodeando el bloque):",
+    "  \"incidents\": [",
+    "    { \"date\": \"2 dic 2026, 9:00 a.m.\", \"title\": \"Título corto del incidente\", \"desc\": \"Descripción de una o dos frases.\" }",
+    "  ]",
+    "",
+    "Si agregas más de uno, van separados por comas dentro de los mismos corchetes: [ {...}, {...} ]",
+    "Las comillas van SIN barra invertida delante, así: \"date\" y no \\\"date\\\". Si copias el ejemplo tal cual, ya están bien."
   ],
   "last_updated": "2 de diciembre de 2026, 9:00 a.m.",
   "services": {
@@ -29,5 +34,5 @@
     "comandos": "operational",
     "central": "operational"
   },
-  "incidents": " { \"date\": \"2 dic 2026, 9:00 a.m.\", \"title\": \"Título corto del incidente\", \"desc\": \"Descripción de una o dos frases.\" }"
+  "incidents": []
 }
